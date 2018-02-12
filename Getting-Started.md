@@ -120,7 +120,7 @@ line and type:
 
 **Downloading and installing APIO**
 
-_Also refer to [Apio changes](https://forum.mystorm.uk/t/testing-the-blackice-with-apio/339)_
+_Also refer to [BlackIce Apio changes](https://forum.mystorm.uk/t/testing-the-blackice-with-apio/339)_
 
 In a command line:
 
