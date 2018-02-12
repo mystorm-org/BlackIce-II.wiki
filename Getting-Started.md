@@ -144,7 +144,7 @@ You will want to access four repositories:
 **The MyStorm tutorial**
 
   ```sh
-  git clone https://github.com/mystorm-org/Guide.git
+  git clone https://github.com/mystorm-org/BlackIce-II/tree/master/examples
   ```
 
 Your first design (Mac/Linux)
