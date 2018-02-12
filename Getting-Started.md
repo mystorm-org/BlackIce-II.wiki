@@ -144,7 +144,7 @@ You will want to access four repositories:
 **The MyStorm tutorial**
 
   ```sh
-  git clone https://github.com/mystorm-org/BlackIce-II/tree/master/examples
+  git clone https://github.com/mystorm-org/BlackIce-II.git
   ```
 
 Your first design (Mac/Linux)
@@ -155,7 +155,7 @@ simplest of these to drive the red LED on the board.  First change into the
 directory with the completed examples
 
   ```sh
-  cd Guide/tutorial/blink
+  cd BlackIce-II/examples/blink
   ```
 
 Then ``make`` the Blink example
@@ -171,7 +171,7 @@ Your first design (Windows)
 From ``cheat_sheet``, change to the ``blink`` directory
 
   ```sh
-  cd Guide\tutorial\blink
+  cd BlackIce-II\examples\blink
   ```
 
 Then synthesize the Blink example with ``apio``
