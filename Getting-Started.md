@@ -1,8 +1,5 @@
 BlackIce II Getting started
 ===========================
-
-| Alan Wood, Dan Gorringe
-
 ![mystorm](./BlackIce.jpg)
 
 Installation prerequisites for Linux
