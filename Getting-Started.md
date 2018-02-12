@@ -109,7 +109,7 @@ the myStorm board.
 
 **Downloading and installing Python**
 
-From the official python website download and install [**Python2.7**](https://www.python.org/downloads/release/python-2713)
+From the official python website download and install [**Python 3**](https://www.python.org/download/releases/3.0/)
 
 Then add to your path. With the default install locations open a command
 line and type:
@@ -123,7 +123,7 @@ line and type:
 In a command line:
 
   ```sh
-  pip install apio
+  pip install -U apio==0.3.0rc1
   ```
 
 Then to download all the apio packages
