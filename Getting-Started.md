@@ -188,19 +188,45 @@ Uploading your design (Mac/Linux)
 
 For Linux:
 
+In first monitor terminal: 
   ```sh
-  make SERIAL=/dev/ttyACM0 upload-linux
+  sudo bash
+  stty -F /dev/ttyACM0 raw
+  cat /dev/ttyACM0
   ```
+Then in another programming terminal:
 
+  ```sh
+  sudo cat chip.bin >/dev/ttyACM0
+  ```
+You should see something like this in the first terminal : 
+  ```sh
+  <Iceboot 0.4> Config done
+  Waiting for USB serial
+  ```
 For Mac:
 
+In first monitor terminal: 
   ```sh
-  make SERIAL=/dev/cu.usbmodem1421 upload-linux
+  sudo bash
+  stty -F /dev/cu.usbmodem1421 raw
+  cat /dev/cu.usbmodem1421
+  ```
+Then in another programming terminal:
+
+  ```sh
+  sudo cat chip.bin >/dev/cu.usbmodem1421
+  ```
+You should see something like this in the first terminal : 
+  ```sh
+  <Iceboot 0.4> Config done
+  Waiting for USB serial
   ```
 
+If you are also using teh second USB connector for debugging with the FPGA:
 **MacOS** - Beware that if you have an earlier version of the CH340 driver you may get a [kernel panic](https://tzapu.com/ch340-ch341-serial-adapters-macos-sierra/) restart try updating to a [newer](https://blog.sengotta.net/signed-mac-os-driver-for-winchiphead-ch340-serial-bridge/)
 
-You may need to use a different value for ``SERIAL`` depending on your
+You may need to use a different device for ``SERIAL`` depending on your
 machine.
 
 Uploading your design (Windows) (1)
