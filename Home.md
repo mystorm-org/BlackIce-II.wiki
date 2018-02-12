@@ -1,3 +1,3 @@
 Welcome to the BlackIce-II wiki!
 
-Getting started
+[Getting Started with BlackIce II](https://github.com/mystorm-org/BlackIce-II/wiki/Getting-Started)
