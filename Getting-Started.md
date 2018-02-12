@@ -115,10 +115,12 @@ Then add to your path. With the default install locations open a command
 line and type:
 
   ```sh
-  set PATH=%PATH%;C:\Python27;C:\Python27\Lib;C:\Python27\DLLs;C:\Python27\Scripts
+  set PATH=%PATH%;C:\Python3;C:\Python27\Lib;C:\Python27\DLLs;C:\Python27\Scripts
   ```
 
 **Downloading and installing APIO**
+
+_Also refer to [Apio changes](https://forum.mystorm.uk/t/testing-the-blackice-with-apio/339)_
 
 In a command line:
 
