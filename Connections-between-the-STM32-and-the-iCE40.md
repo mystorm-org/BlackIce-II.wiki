@@ -5,6 +5,10 @@ it can be used for any kind of application that needs a processor and some custo
 
 So if we want to use it for that, we need to know which ways are available to communicate between the STM32 and the FPGA.
 
+In the table below, the *STM32 Functional Pin* is the name that is assigned to the pin in the BlackIce schematic. The *iCE40 User Name* is the name
+that has been assigned in the ```examples/common/blackice-ii.pcf``` file of the BlackIce-II GitHub repo. This way, you can use the
+pin name straight in your Verilog design.
+
 | Schematic Signal | STM32 Functional Pin | iCE40 User Name | Special Board Function        | Comments                                                                                          |
 |------------------|----------------------|-----------------|-------------------------------|---------------------------------------------------------------------------------------------------|
 | DIG16            | PD2                  | PMOD[51]        | Switch SW2.1                  | This pin can only be used as input, since the switch will force a hard GND when closed.           |
@@ -20,11 +24,12 @@ So if we want to use it for that, we need to know which ways are available to co
 | SCK              | PB3                  | PMOD[53]        | SPI FPGA bitstream download   | At bootup, configured as SPI slave by FPGA. After that, usable as GPIO between STM32 and FPGA.    |
 | MISO             | PB4                  | PMOD[54]        | SPI FPGA bitstream download   | At bootup, configured as SPI slave by FPGA. After that, usable as GPIO between STM32 and FPGA.    |
 | MOSI             | PB5                  | PMOD[55]        | SPI FPGA bitstream download   | At bootup, configured as SPI slave by FPGA. After that, usable as GPIO between STM32 and FPGA.    |
-| QCS#             | PA2/QUADSPI\_BK1\_NCS  | <IOR_117>       | High-speed QUAD SPI interface | Usable as GPIO, or as QUADSPI slave.                                                              |
-| QCK              | PA3/QUADSPI\_CLK      | <IOR_118>       | High-speed QUAD SPI interface | Usable as GPIO, or as QUADSPI slave.                                                              |
-| QD0              | PB1/QUADSPI\_BK1\_IO0  | <IOR_119>       | High-speed QUAD SPI interface | Usable as GPIO, or as QUADSPI slave.                                                              |
-| QD1              | PB0/QUADSPI\_BK1\_IO1  | <IOR_120>       | High-speed QUAD SPI interface | Usable as GPIO, or as QUADSPI slave.                                                              |
-| QD2              | PA7/QUADSPI\_BK1\_IO2  | <IOR_115>       | High-speed QUAD SPI interface | Usable as GPIO, or as QUADSPI slave.                                                              |
-| QD3              | PA6/QUADSPI\_BK1\_IO3  | <IOR_116>       | High-speed QUAD SPI interface | Usable as GPIO, or as QUADSPI slave.                                                              |
+| QCS#             | PA2/QUADSPI\_BK1\_NCS  | QSPICSN       | High-speed QUAD SPI interface | Usable as GPIO, or as QUADSPI slave.                                                              |
+| QCK              | PA3/QUADSPI\_CLK       | QSPICK        | High-speed QUAD SPI interface | Usable as GPIO, or as QUADSPI slave.                                                              |
+| QD0              | PB1/QUADSPI\_BK1\_IO0  | QSPIDQ[0]     | High-speed QUAD SPI interface | Usable as GPIO, or as QUADSPI slave.                                                              |
+| QD1              | PB0/QUADSPI\_BK1\_IO1  | QSPIDQ[1]     | High-speed QUAD SPI interface | Usable as GPIO, or as QUADSPI slave.                                                              |
+| QD2              | PA7/QUADSPI\_BK1\_IO2  | QSPIDQ[2]     | High-speed QUAD SPI interface | Usable as GPIO, or as QUADSPI slave.                                                              |
+| QD3              | PA6/QUADSPI\_BK1\_IO3  | QSPIDQ[3]     | High-speed QUAD SPI interface | Usable as GPIO, or as QUADSPI slave.                                                              |
 
+Conclusion: the most pins to use for communication between the STM32 and the FPGA are the quad SPI pins.
 
