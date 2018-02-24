@@ -1,13 +1,14 @@
-
-
+# Introduction
 The BlackIce board has a pretty powerful STM32 microcontroller. By default, it's used to program the FPGA bitstream and then just sit idle, but
 it can be used for any kind of application that needs a processor and some custom hardware.
 
 So if we want to use it for that, we need to know which options are available to exchange data between the STM32 and the FPGA.
 
-In the table below, the *STM32 Functional Pin* is the name that is assigned to the pin in the BlackIce schematic. The *iCE40 User Name* is the name
+In the table below, the *STM32 Functional Pin* column contains  the name that is assigned to the pin in the BlackIce schematic. The *iCE40 User Name* column contains the name
 that has been assigned in the ```examples/common/blackice-ii.pcf``` file of the BlackIce-II GitHub repo. This way, you can use the
 pin name straight in your Verilog design.
+
+# Shared Signals between the STM32 and the FPGA
 
 | Schematic Signal | STM32 Functional Pin | iCE40 User Name | Special Board Function        | Comments                                                                                          |
 |------------------|----------------------|-----------------|-------------------------------|---------------------------------------------------------------------------------------------------|
@@ -33,5 +34,8 @@ pin name straight in your Verilog design.
 | DONE             | PB7                  | DONE            |                               |                                                                                                   |
 | RESET            | PB6                  | <CRESET_B>      | iCE40 global reset            | This pin is used by the STM32 to completely reset the iCE40. It cannot be used for anything else. |
 
-Conclusion: the most pins to use for communication between the STM32 and the FPGA are the quad SPI pins.
+# Conclusion
 
+For lower data rates, the most obvious solution is to use an SPI interface on the same IO pins that are used to load the bitstream. This also has the additional advantage that you can reuse major parts of the ```iceboot``` firmware.
+
+For very high data rates, the quad SPI pins are the best option.
