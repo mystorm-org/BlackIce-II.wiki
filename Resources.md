@@ -26,6 +26,14 @@
 
     Description of iCE40 family features, logic blocks, RAMs, PLLs, IOs, pinout etc.
 
+* [iCE40TM LP/HX/LM Family Handbook](http://www.latticesemi.com/view_document?document_id=50497)
+
+    All the gory details of the iCE40.
+
+* [iCE40 Programming and Configuration](http://www.latticesemi.com/view_document?document_id=46502)
+
+    Detailed information about how to download bitstreams into the FPGA over SPI.
+
 [iCE40 LP/HX/LM Product Page]: http://www.latticesemi.com/en/Products/FPGAandCPLD/iCE40
 [iCE40 LP/HX Family Data Sheet]: http://www.latticesemi.com/view_document?document_id=49312
 
@@ -46,6 +54,11 @@
 * [GNU ARM Embedded Toolchain]
 
     When you want to run custom firmware on the microcontroller.
+
+* STM32L433RC Special Pin Assignement: Table starts on page 56 of the [STM32L433xx Datasheet]
+
+    This is important if you want to use special features, such as the QUADSPI interface between the STM32 and the FPGA.
+    The STM32L433RC uses a LQFP64 package, as seen in figure 7 on page 57.
 
 [STM32L433 Product Page]: http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32-ultra-low-power-mcus/stm32l4-series/stm32l4x3/stm32l433rc.html
 [STM32L433xx Datasheet]: http://www.st.com/content/ccc/resource/technical/document/datasheet/f7/a0/fc/27/24/4e/4f/3f/DM00257192.pdf/files/DM00257192.pdf/jcr:content/translations/en.DM00257192.pdf
