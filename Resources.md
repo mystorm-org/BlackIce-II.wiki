@@ -2,12 +2,18 @@
 # BlackIce-II Resources
 
 * [BlackIce-II on Github](https://github.com/mystorm-org/BlackIce-II)
+
     Source code of the hardware, firmware, and examples.
 * [BlackIce-II Wiki](Home)
+
     You're reading it right now!
+
 * [myStorm Forum](https://forum.mystorm.uk)
+
     A friendly community about your board.
+
 * [Getting started with myStorm BlackIce](https://nanode0000.wordpress.com/2017/08/16/getting-started-with-mystorm-blackice/)
+
     A very long blog post that 
     discusses design decisions of the original BlackIce board, as well as instructions on how to use. Some things are out of date! For example, you can't
     use the USB2 port (/dev/ttyUSB0) anymore to download an FPGA bitstream. This has to happen over USB1 (/dev/ttyACM0).
@@ -17,6 +23,7 @@
 
 * [iCE40 LP/HX/LM Product Page]
 * [iCE40 LP/HX Family Data Sheet] 
+
     Description of iCE40 family features, logic blocks, RAMs, PLLs, IOs, pinout etc.
 
 [iCE40 LP/HX/LM Product Page]: http://www.latticesemi.com/en/Products/FPGAandCPLD/iCE40
@@ -25,12 +32,19 @@
 # STM32L433 Resources
 
 * [STM32L433 Product Page]
+
     Home page with links to a lot of STM32L433 microcontoller resources
+
 * [STM32L433xx Datasheet]
+
     PDF with feature list, block diagrams, pinouts, address maps. Not quite the detail of the reference manual, but a good starting point.
+
 * [STM32L4xxxx Reference Manual]
+
     Large PDF. If you really want to know all the ins and outs of the microcontroller, this is the document to get.
+
 * [GNU ARM Embedded Toolchain]
+
     When you want to run custom firmware on the microcontroller.
 
 [STM32L433 Product Page]: http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32-ultra-low-power-mcus/stm32l4-series/stm32l4x3/stm32l433rc.html
