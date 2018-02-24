@@ -20,14 +20,14 @@ PATH=$PATH:/home/ubuntu/gcc-arm-none-eabi-7-2017-q4-major/bin
 
 ## Trial Compile
 
-If you don't have a C project yet to compile, just try to recompile the STM32 iceboot firmware that comes standard with your BlackIce-II board.
+If you don't have a C project yet to compile, just try to recompile the STM32 ```iceboot``` firmware that comes standard with your BlackIce-II board.
 
 Get the BlackIce-II github repo, if you don't have it already: 
 ```
 git clone https://github.com/mystorm-org/BlackIce-II.git
 ```
 
-Now compile it:
+Now compile the ```iceboot``` firmware:
 ```
 cd BlackIce-II/firmware/iceboot
 make clean
