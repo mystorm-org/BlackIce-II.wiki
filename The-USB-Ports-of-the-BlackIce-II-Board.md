@@ -2,6 +2,9 @@
 
 The BlackIce-II has 2 USB ports. Let's be creative and call them USB1 and USB2.
 
+They are marked as such in the picture below:
+![BlackIce Board Marked](./assets/BlackIce-top-marked.jpg)
+
 # USB1
 
 USB1 is connected to straight to the built-in USB port of the STM32 chip. 
