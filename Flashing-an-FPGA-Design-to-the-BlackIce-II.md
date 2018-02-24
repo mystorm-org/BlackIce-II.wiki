@@ -74,5 +74,9 @@ Note the ```mass-erase:force``` option above!
 
 After this, your BlackIce-II will be back in original condition.
 
+If you're worried about completely bricking your board by erasing the internal flash completely, don't be: unlike some other microcontrollers, 
+the STM32L433 has its DFU firmware stored an immutable internal ROM. So there will always be a way to reprogram it.
 
 [Getting Started]: https://github.com/mystorm-org/BlackIce-II/wiki/Getting-Started
+
+
