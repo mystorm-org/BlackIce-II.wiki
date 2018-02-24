@@ -18,5 +18,6 @@ to the USB ports of your board:
 
 [The USB Ports of the BlackIce-II Board](The-USB-Ports-of-the-BlackIce-II-Board)
 
-[STM32 Information](STM32-Information)
+[Compiling STM32 firmware](Compiling-STM32-firmware)
 
+[Resources](Resources)
