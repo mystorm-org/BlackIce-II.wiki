@@ -209,7 +209,7 @@ For Mac:
 In first monitor terminal: 
   ```sh
   sudo bash
-  stty -F /dev/cu.usbmodem1421 raw
+  stty -f /dev/cu.usbmodem1421 raw
   cat /dev/cu.usbmodem1421
   ```
 Then in another programming terminal:
