@@ -64,7 +64,7 @@ Found DFU: [0483:df11] ver=2200, devnum=14, cfg=1, intf=0, path="1-1", alt=0, na
 
 The STM32 provides 4 different DFU services. We are currently only interested in the one at the bottom, the internal flash.
 
-We can see that the flash is located at address 0x08000000, and that it has 128 pages of that are 2K bytes each (which corresponds to an expected 256KB of internal flash.)
+We can see that the flash is located at address 0x08000000, and that it has 128 pages that are 2K bytes each (which corresponds to an expected 256KB of internal flash.)
 
 
 ## Dump the Full Contents of the STM32L433 Flash
