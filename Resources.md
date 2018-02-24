@@ -55,7 +55,7 @@
 
     When you want to run custom firmware on the microcontroller.
 
-* STM32L433RC Special Pin Assignement: Table starts on page 56 of the [STM32L433xx Datasheet]
+* STM32L433RC Special Pin Assignment: Table starts on page 56 of the [STM32L433xx Datasheet]
 
     This is important if you want to use special features, such as the QUADSPI interface between the STM32 and the FPGA.
     The STM32L433RC uses a LQFP64 package, as seen in figure 7 on page 57.
