@@ -1,0 +1,40 @@
+
+# BlackIce-II Resources
+
+* [BlackIce-II on Github](https://github.com/mystorm-org/BlackIce-II)
+    Source code of the hardware, firmware, and examples.
+* [BlackIce-II Wiki](Home)
+    You're reading it right now!
+* [myStorm Forum](https://forum.mystorm.uk)
+    A friendly community about your board.
+* [Getting started with myStorm BlackIce](https://nanode0000.wordpress.com/2017/08/16/getting-started-with-mystorm-blackice/)
+    A very long blog post that 
+    discusses design decisions of the original BlackIce board, as well as instructions on how to use. Some things are out of date! For example, you can't
+    use the USB2 port (/dev/ttyUSB0) anymore to download an FPGA bitstream. This has to happen over USB1 (/dev/ttyACM0).
+    Still, an essential read to understand your board better!
+
+# ICE40 FPGA Resources
+
+* [iCE40 LP/HX/LM Product Page]
+* [iCE40 LP/HX Family Data Sheet] 
+    Description of iCE40 family features, logic blocks, RAMs, PLLs, IOs, pinout etc.
+
+[iCE40 LP/HX/LM Product Page]: http://www.latticesemi.com/en/Products/FPGAandCPLD/iCE40
+[iCE40 LP/HX Family Data Sheet]:(http://www.latticesemi.com/view_document?document_id=49312)
+
+# STM32L433 Resources
+
+* [STM32L433 Product Page]
+    Home page with links to a lot of STM32L433 microcontoller resources
+* [STM32L433xx Datasheet]
+    PDF with feature list, block diagrams, pinouts, address maps. Not quite the detail of the reference manual, but a good starting point.
+* [STM32L4xxxx Reference Manual]
+    Large PDF. If you really want to know all the ins and outs of the microcontroller, this is the document to get.
+* [GNU ARM Embedded Toolchain]
+    When you want to run custom firmware on the microcontroller.
+
+[STM32L433 Product Page]: http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32-ultra-low-power-mcus/stm32l4-series/stm32l4x3/stm32l433rc.html
+[STM32L433xx Datasheet]: http://www.st.com/content/ccc/resource/technical/document/datasheet/f7/a0/fc/27/24/4e/4f/3f/DM00257192.pdf/files/DM00257192.pdf/jcr:content/translations/en.DM00257192.pdf
+[STM32L4xxxx Reference Manual]: http://www.st.com/content/ccc/resource/technical/document/reference_manual/group0/b0/ac/3e/8f/6d/21/47/af/DM00151940/files/DM00151940.pdf/jcr:content/translations/en.DM00151940.pdf
+[GNU ARM Embedded Toolchain]: https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads
+

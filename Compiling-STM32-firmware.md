@@ -36,14 +36,7 @@ make output/iceboot.raw
 
 If all goes well, you should see a fresh built ```iceboot.raw``` file in the output directory.
 
-You can upload this file with dfu-utils, as described [here](./DFU operations on the BlackIce-II).
+You can upload this file with dfu-utils, as described [here](DFU-operations-on-the-BlackIce-II).
 
-
-# Resources
-
-* [STM32L433 Reference Manual] (Large PDF file!)
-* [GNU ARM Embedded Toolchain]
-
-
-[STM32L433 Reference Manual]: http://www.st.com/content/ccc/resource/technical/document/reference_manual/group0/b0/ac/3e/8f/6d/21/47/af/DM00151940/files/DM00151940.pdf/jcr:content/translations/en.DM00151940.pdf
 [GNU ARM Embedded Toolchain]: https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads
+
