@@ -20,7 +20,7 @@
     Description of iCE40 family features, logic blocks, RAMs, PLLs, IOs, pinout etc.
 
 [iCE40 LP/HX/LM Product Page]: http://www.latticesemi.com/en/Products/FPGAandCPLD/iCE40
-[iCE40 LP/HX Family Data Sheet]:(http://www.latticesemi.com/view_document?document_id=49312)
+[iCE40 LP/HX Family Data Sheet]: http://www.latticesemi.com/view_document?document_id=49312
 
 # STM32L433 Resources
 
