@@ -10,8 +10,8 @@ This makes it a very powerful and fast USB interface with a lot of flexilibity. 
 programmed to behave like any USB device imaginable, with multiple end-points per device.
 
 The default BlackIce-II ```iceboot``` firmware uses USB1 to do a volatilabe download of a bitstream into the FPGA, or to program a bitstream into 
-the internal flash of the STM32. You can read more about this in the "[Loading an FPGA Design to the BlackIce-II](Loading an FPGA Design to the BlackIce-II)" and
-"[Flashing an FPGA Design to the BlackIce-II](Flashing an FPGA Design to the BlackIce-II)" articles.
+the internal flash of the STM32. You can read more about this in the "[Loading an FPGA Design to the BlackIce-II](Loading-an-FPGA-Design-to-the-BlackIce-II)" and
+"[Flashing an FPGA Design to the BlackIce-II](Flashing-an-FPGA-Design-to-the-BlackIce-II)" articles.
 
 It's totally possible to repurpose USB1 for your own applications by writing, and flashing, new firmware for the STM32.
 

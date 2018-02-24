@@ -229,7 +229,7 @@ ubuntu@ubuntu-xenial:~$ ls -als /dev/ttyUSB*
 
 # Success!
 
-Finally, we can now reproduce the Linux example of the [Getting Started Guide](https://github.com/mystorm-org/BlackIce-II/wiki/Getting-Started) of the BlackIce-II Wiki: 
+Finally, we can now reproduce the Linux example of the [Getting Started Guide](Getting-Started) of the BlackIce-II Wiki: 
 
 
 ```

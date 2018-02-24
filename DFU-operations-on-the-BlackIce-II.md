@@ -25,8 +25,6 @@ This is why you need to used a patched version of ```dfu-util```, which can be f
 
 I've installed it as follows:
 ```
-#!
-
 sudo apt-get install libusb-1.0.0 libusb-1.0.0-dev
 git clone https://github.com/mystorm-org/dfu-util.git
 cd dfu-util
