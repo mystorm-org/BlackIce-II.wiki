@@ -3,7 +3,7 @@
 The BlackIce board has a pretty powerful STM32 microcontroller. By default, it's used to program the FPGA bitstream and then just sit idle, but
 it can be used for any kind of application that needs a processor and some custom hardware.
 
-So if we want to use it for that, we need to know which ways are available to communicate between the STM32 and the FPGA.
+So if we want to use it for that, we need to know which options are available to exchange data between the STM32 and the FPGA.
 
 | Schematic Signal | STM32 Functional Pin | iCE40 User Name | Special Board Function        | Comments                                                                                          |
 |------------------|----------------------|-----------------|-------------------------------|---------------------------------------------------------------------------------------------------|
