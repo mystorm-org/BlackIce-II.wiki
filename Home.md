@@ -8,16 +8,15 @@ If you are running Windows or macOS, you can easily get such an environment by r
 The instructions below provide some pointer on how to configure your virtual machine such that it can talk
 to the USB ports of your board:
 
-[Using the BlackIce-II in a Vagrant Virtual Machine](Using the BlackIce-II in a Vagrant Virtual Machine)
+[Using the BlackIce-II in a Vagrant Virtual Machine](Using-the-BlackIce-II-in-a-Vagrant-Virtual-Machine)
 
+[Loading an FPGA Design to the BlackIce-II](Loading-an-FPGA-Design-to-the-BlackIce-II)
 
-[Loading an FPGA Design to the BlackIce-II](Loading an FPGA Design to the BlackIce-II)
+[DFU operations on the BlackIce-II](DFU-operations-on-the-BlackIce-II)
 
-[DFU operations on the BlackIce-II](DFU operations on the BlackIce-II)
+[Flashing an FPGA Design to the BlackIce-II](Flashing-an-FPGA-Design-to-the-BlackIce-II)
 
-[Flashing an FPGA Design to the BlackIce-II](Flashing an FPGA Design to the BlackIce-II)
+[The USB Ports of the BlackIce-II Board](The-USB-Ports-of-the-BlackIce-II-Board)
 
-[The USB Ports of the BlackIce-II Board](The USB Ports of the BlackIce-II Board)
-
-[STM32 Information](STM32 Information)
+[STM32 Information](STM32-Information)
 
