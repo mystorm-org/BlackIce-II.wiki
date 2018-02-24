@@ -60,6 +60,9 @@ File downloaded successfully
 Once completed, switch back to normal boot mode by putting the jumper back in place.
 Plug in the USB cable, and you'll see the LED blinking!
 
+Note: the default ```iceboot``` firmware will still allow the download of a new bitstream after it has programmed the FPGA with the
+non-volatile bitstream after power up!
+
 # Erasing a Bitstream from the Internal Flash
 
 If you want to go back to the default state, where bitstreams must be uploaded over USB, yet need to erase the bitstream from the internal flash.
