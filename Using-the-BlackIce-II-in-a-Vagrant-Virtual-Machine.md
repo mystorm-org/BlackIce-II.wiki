@@ -29,8 +29,6 @@ To figure out the vendor ID and product ID of each mode, just plug in the USB ca
 
 
 ```
-#!bash
-
 /Applications/VirtualBox.app/Contents/MacOS/VBoxManage list usbhost
 ```
 
@@ -41,8 +39,6 @@ You will see a lot of USB devices that are standard on your MacBook, but there w
 
 USB1, normal mode:
 ```
-#!
-
 UUID:               <some unique identifier string>
 VendorId:           0x0483 (0483)
 ProductId:          0x5740 (5740)
@@ -59,8 +55,6 @@ Current State:      Busy
 USB1, DFU mode:
 
 ```
-#!
-
 UUID:               <some unique identifier string>
 VendorId:           0x0483 (0483)
 ProductId:          0xdf11 (DF11)
@@ -77,8 +71,6 @@ Current State:      Available
 USB2:
 
 ```
-#!
-
 UUID:               <some unique identifier string>
 VendorId:           0x1a86 (1A86)
 ProductId:          0x7523 (7523)
@@ -94,8 +86,6 @@ Current State:      Available
 The only thing we really care about here are the product name, the vendor ID and the product ID fields.
 
 ```
-#!
-
 Product:            STM32 Virtual ComPort
 VendorId:           0x0483 (0483)
 ProductId:          0x5740 (5740)
@@ -117,8 +107,6 @@ In your ```Vagrantfile```, you should have something like this:
 
 
 ```
-#!Ruby
-
   config.vm.provider "virtualbox" do |vb|
     # Display the VirtualBox GUI when booting the machine
     vb.gui = false
@@ -135,8 +123,6 @@ Change that as follows:
 
 
 ```
-#!Ruby
-
   config.vm.provider "virtualbox" do |vb|
     # Display the VirtualBox GUI when booting the machine
     vb.gui = false
@@ -163,8 +149,6 @@ You should seem something like this for the different USB devices:
 
 
 ```
-#!
-
 ubuntu@ubuntu-xenial:~$ lsusb
 Bus 001 Device 002: ID 1a86:7523 QinHeng Electronics HL-340 USB-Serial adapter
 Bus 001 Device 001: ID 1d6b:0001 Linux Foundation 1.1 root hub
@@ -187,8 +171,6 @@ To add the necessary drivers, add the following command to the ```Vagrantfile```
 
 
 ```
-#!bash
-
 sudo apt-get install linux-image-extra-virtual
 ```
 
@@ -200,8 +182,6 @@ Inside the virtual machine, now type the following:
 
 
 ```
-#!bash
-
 dmesg -w
 ```
 
@@ -209,8 +189,6 @@ When you plug in USB1, you will now see the following:
 
 
 ```
-#!
-
 [  602.440327] usb 1-1: new full-speed USB device number 5 using ohci-pci
 [  602.726637] usb 1-1: New USB device found, idVendor=0483, idProduct=5740
 [  602.726642] usb 1-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
@@ -225,8 +203,6 @@ Success! ```ttyACM0``` has been added as a device.
 You will also see it in the ```/dev``` directory:
 
 ```
-#!
-
 ubuntu@ubuntu-xenial:~$ ls -als  /dev/ttyACM*
 0 crw-rw---- 1 root dialout 166, 0 Feb 22 07:18 /dev/ttyACM0
 ```
@@ -235,8 +211,6 @@ Similarly for USB2, ```dmesg -w``` will show the following:
 
 
 ```
-#!
-
 [  816.417666] usb 1-1: new full-speed USB device number 9 using ohci-pci
 [  816.688523] usb 1-1: New USB device found, idVendor=1a86, idProduct=7523
 [  816.688527] usb 1-1: New USB device strings: Mfr=0, Product=2, SerialNumber=0
@@ -249,8 +223,6 @@ And, indeed, ```ttyUSB0``` will be present as well:
 
 
 ```
-#!
-
 ubuntu@ubuntu-xenial:~$ ls -als /dev/ttyUSB*
 0 crw-rw---- 1 root dialout 188, 0 Feb 22 07:20 /dev/ttyUSB0
 ```
@@ -261,8 +233,6 @@ Finally, we can now reproduce the Linux example of the [Getting Started Guide](h
 
 
 ```
-#!
-
 ubuntu@ubuntu-xenial:~$ sudo bash
 root@ubuntu-xenial:~# stty -F /dev/ttyACM0 raw
 root@ubuntu-xenial:~# cat /dev/ttyACM0
@@ -273,7 +243,5 @@ and
 
 
 ```
-#!
-
 ubuntu@ubuntu-xenial:~/projects/BlackIce-II/examples/blink$ sudo cat chip.bin > /dev/ttyACM0
 ```
