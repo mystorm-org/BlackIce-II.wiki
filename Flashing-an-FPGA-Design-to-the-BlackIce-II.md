@@ -65,6 +65,8 @@ non-volatile bitstream after power up!
 
 # Erasing a Bitstream from the Internal Flash
 
+## Completely Erasing the Internal Flash
+
 If you want to go back to the default state, where bitstreams are only uploaded over USB, yet need to erase the bitstream from the internal flash.
 
 Use the following command completely erases the contents of the flash, and then reprograms the ```iceboot```:
@@ -80,6 +82,17 @@ After this, your BlackIce-II will be back in original condition.
 If you're worried about completely bricking your board by erasing the internal flash completely, don't be: unlike some other microcontrollers, 
 the STM32L433 has its DFU firmware stored an immutable internal ROM. So there will always be a way to reprogram it.
 
-[Getting Started]: https://github.com/mystorm-org/BlackIce-II/wiki/Getting-Started
+## Just Erasing the Bitstream
 
+If all you want to do is erase the bitstream from the flash, but leave the rest as is, just create a file with all zeros with the same
+size as a regular bitstream (135100 bytes), and program that as a bitstream.
+
+Like this:
+```
+dd if=/dev/zero of=zeroes.bin bs=135100 count=1
+dfu-util -a 0 -s 0x0801f000 -D zeroes.bin
+```
+
+
+[Getting Started]: https://github.com/mystorm-org/BlackIce-II/wiki/Getting-Started
 
