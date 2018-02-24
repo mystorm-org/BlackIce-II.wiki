@@ -12,7 +12,7 @@ The ```iceboot``` firmware works as follows:
 * Initialize various aspects of the chip
 * Check address location 0x0801F000 for the presence of an FPGA bitstream file. (The internal flash starts at address 0x08000000.)
     If present, the program the FPGA with the resident bitstream file.
-* Monitor the USB port until an FPGA bitstream is detected.
+* Monitor the USB1 port until an FPGA bitstream is detected.
     When detected, program the FPGA with the incoming bitstream.
 
 # Programming the FPGA Bitstream into the Internal Flash
@@ -65,7 +65,7 @@ non-volatile bitstream after power up!
 
 # Erasing a Bitstream from the Internal Flash
 
-If you want to go back to the default state, where bitstreams must be uploaded over USB, yet need to erase the bitstream from the internal flash.
+If you want to go back to the default state, where bitstreams are only uploaded over USB, yet need to erase the bitstream from the internal flash.
 
 Use the following command completely erases the contents of the flash, and then reprograms the ```iceboot```:
 
