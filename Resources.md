@@ -60,6 +60,13 @@
     This is important if you want to use special features, such as the QUADSPI interface between the STM32 and the FPGA.
     The STM32L433RC uses a LQFP64 package, as seen in figure 7 on page 57.
 
+* [STM32CubeL4 Development Libraries](http://www.st.com/en/embedded-software/stm32cubel4.html)
+
+    The [firmware](https://github.com/mystorm-org/BlackIce-II/firmware) directory of the BlackIce-II repo should give you
+    a good starting point to start developing your own STM32 firmware. But it's only a subset of the humongous amount of 
+    driver and example software that's available on the ST website.
+
+
 [STM32L433 Product Page]: http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32-ultra-low-power-mcus/stm32l4-series/stm32l4x3/stm32l433rc.html
 [STM32L433xx Datasheet]: http://www.st.com/content/ccc/resource/technical/document/datasheet/f7/a0/fc/27/24/4e/4f/3f/DM00257192.pdf/files/DM00257192.pdf/jcr:content/translations/en.DM00257192.pdf
 [STM32L4xxxx Reference Manual]: http://www.st.com/content/ccc/resource/technical/document/reference_manual/group0/b0/ac/3e/8f/6d/21/47/af/DM00151940/files/DM00151940.pdf/jcr:content/translations/en.DM00151940.pdf

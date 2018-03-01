@@ -16,20 +16,20 @@ pin name straight in your Verilog design.
 | SCK              | PB3                  | PMOD[53]        | SPI FPGA bitstream download   | At bootup, configured as SPI slave by FPGA. After that, usable as GPIO between STM32 and FPGA.    |
 | MISO             | PB4                  | PMOD[54]        | SPI FPGA bitstream download   | At bootup, configured as SPI slave by FPGA. After that, usable as GPIO between STM32 and FPGA.    |
 | MOSI             | PB5                  | PMOD[55]        | SPI FPGA bitstream download   | At bootup, configured as SPI slave by FPGA. After that, usable as GPIO between STM32 and FPGA.    |
-| QCS#             | PA2                  | QSPICSN       | High-speed QUAD SPI interface | Usable as GPIO, or as QUADSPI slave.                                                              |
-| QCK              | PA3                  | QSPICK        | High-speed QUAD SPI interface | Usable as GPIO, or as QUADSPI slave.                                                              |
-| QD0              | PB1                  | QSPIDQ[0]     | High-speed QUAD SPI interface | Usable as GPIO, or as QUADSPI slave.                                                              |
-| QD1              | PB0                  | QSPIDQ[1]     | High-speed QUAD SPI interface | Usable as GPIO, or as QUADSPI slave.                                                              |
-| QD2              | PA7                  | QSPIDQ[2]     | High-speed QUAD SPI interface | Usable as GPIO, or as QUADSPI slave.                                                              |
-| QD3              | PA6                  | QSPIDQ[3]     | High-speed QUAD SPI interface | Usable as GPIO, or as QUADSPI slave.                                                              |
+| QCS#             | PA2                  | QSPICSN         | High-speed QUAD SPI interface | Usable as GPIO, or as QUADSPI slave.                                                              |
+| QCK              | PA3                  | QSPICK          | High-speed QUAD SPI interface | Usable as GPIO, or as QUADSPI slave.                                                              |
+| QD0              | PB1                  | QSPIDQ[0]       | High-speed QUAD SPI interface | Usable as GPIO, or as QUADSPI slave.                                                              |
+| QD1              | PB0                  | QSPIDQ[1]       | High-speed QUAD SPI interface | Usable as GPIO, or as QUADSPI slave.                                                              |
+| QD2              | PA7                  | QSPIDQ[2]       | High-speed QUAD SPI interface | Usable as GPIO, or as QUADSPI slave.                                                              |
+| QD3              | PA6                  | QSPIDQ[3]       | High-speed QUAD SPI interface | Usable as GPIO, or as QUADSPI slave.                                                              |
 | RX               | PA10                 | PMOD[2]         | UART RX                       | Driven by the CH340 with serial data received from USB2.                                          |
 | TX               | PA10                 | PMOD[3]         | UART TX                       | At bootup, driven by the STM32. After that, it's usable as a GPIO between STM32 and FPGA.         |
-| DIG16            | PD2                  | PMOD[51]        | Switch SW2.1                  | This pin can only be used as input, since the switch will force a hard GND when closed.           |
-| DIG17            | PC10                 | PMOD[50]        | Switch SW2.2                  | This pin can only be used as input, since the switch will force a hard GND when closed.           |
-| DIG18            | PC11                 | PMOD[49]        | Switch SW1.2                  | This pin can only be used as input, since the switch will force a hard GND when closed.           |
-| DIG19            | PC12                 | PMOD[48]        | Switch SW1.1                  | This pin can only be used as input, since the switch will force a hard GND when closed.           |
-| B1               | PC8                  | B1              | Button S3                     | This pin can only be used as input, since the button will force a hard GND when closed.           |
-| B2               | PC9                  | B2              | Button S4                     | This pin can only be used as input, since the button will force a hard GND when closed.           |
+| DIG16            | PD2                  | PMOD[51]        | Switch SW2.1, SDCard          | Make sure switch is open when using as GPIO or SDCard to avoid short circuit!                     |
+| DIG17            | PC10                 | PMOD[50]        | Switch SW2.2, SDCard          | Make sure switch is open when using as GPIO or SDCard to avoid short circuit!                     |
+| DIG18            | PC11                 | PMOD[49]        | Switch SW1.2, SDCard          | Make sure switch is open when using as GPIO or SDCard to avoid short circuit!                     |
+| DIG19            | PC12                 | PMOD[48]        | Switch SW1.1, SDCard          | Make sure switch is open when using as GPIO or SDCard to avoid short circuit!                     |
+| B1               | PC8                  | B1              | Button S3, SDCard             | Don't press button open when using as GPIO or SDCard to avoid short circuit!                      |
+| B2               | PC9                  | B2              | Button S4, SDCard             | Don't press button open when using as GPIO or SDCard to avoid short circuit!                      |
 | DBG1             | PC13-TAMPER-RTC      | DBG1            |                               |                                                                                                   |
 | DONE             | PB7                  | DONE            |                               |                                                                                                   |
 | RESET            | PB6                  | <CRESET_B>      | iCE40 global reset            | This pin is used by the STM32 to completely reset the iCE40. It cannot be used for anything else. |
