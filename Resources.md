@@ -45,6 +45,13 @@
 
     Detailed information about the capabilities of iCE40 memories, and how to use them in your design.
 
+* [Lattice ICE Technology Library](http://www.latticesemi.com/view_document?document_id=52046)
+
+    Handbook with cell primitives. Check out the Yosys ```ice40/cells_sim.v``` file for Verilog models of the ICE40
+    primitives. You can find the location by executing: ```yosys-config --datdir/ice40/cells_sim.v```
+
+    The most useful primitives will be those of the IOs (e.g. SB_IO) and RAMs.
+
 [iCE40 LP/HX/LM Product Page]: http://www.latticesemi.com/en/Products/FPGAandCPLD/iCE40
 [iCE40 LP/HX Family Data Sheet]: http://www.latticesemi.com/view_document?document_id=49312
 
