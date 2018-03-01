@@ -50,7 +50,8 @@
     Handbook with cell primitives. Check out the Yosys ```ice40/cells_sim.v``` file for Verilog models of the ICE40
     primitives. You can find the location by executing: ```yosys-config --datdir/ice40/cells_sim.v```
 
-    The most useful primitives will be those of the IOs (e.g. SB_IO) and RAMs.
+    The most useful primitives will be those of the IOs (e.g. SB_IO), RAMs, and PLLs. (Note that some primitives
+    may be ```ice40/cells_sim.v``` but as a black box only, without an actual simulation model!)
 
 [iCE40 LP/HX/LM Product Page]: http://www.latticesemi.com/en/Products/FPGAandCPLD/iCE40
 [iCE40 LP/HX Family Data Sheet]: http://www.latticesemi.com/view_document?document_id=49312
