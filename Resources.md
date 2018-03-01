@@ -50,6 +50,10 @@
 
 # STM32L433 Resources
 
+* STM32L433RCT6
+
+    Name of the exact STM32L433 controller that's soldered on your board.
+
 * [STM32L433 Product Page]
 
     Home page with links to a lot of STM32L433 microcontoller resources
@@ -82,3 +86,19 @@
 [STM32L433xx Datasheet]: http://www.st.com/content/ccc/resource/technical/document/datasheet/f7/a0/fc/27/24/4e/4f/3f/DM00257192.pdf/files/DM00257192.pdf/jcr:content/translations/en.DM00257192.pdf
 [STM32L4xxxx Reference Manual]: http://www.st.com/content/ccc/resource/technical/document/reference_manual/group0/b0/ac/3e/8f/6d/21/47/af/DM00151940/files/DM00151940.pdf/jcr:content/translations/en.DM00151940.pdf
 [GNU ARM Embedded Toolchain]: https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads
+
+# Miscellaneous 
+
+* [IS61WV25616EDBLL-10TLI](http://www.issi.com/WW/pdf/61-64WV25616EDBLL.pdf) 512KByte SRAM
+
+    Note: the [board schematic] says IS62WV25616DBLL-10TLI, but this component has been discontinued and replaced by the IS61WV25616EDBLL-10TLI.
+
+* CH340G USB-to-Serial Converter pinout
+
+![CH340G pinout](./assets/CH340G-pinout.gif)
+
+* [SN74CBTLV3257](http://www.ti.com/lit/ds/symlink/sn74cbtlv3257.pdf) 4-Bit Multiplexer/Demultiplexer
+
+    Although not named, you can find this chip in the top right part of the [board schematic], right above the 100 MHz oscillator.
+
+[board schematic]: https://github.com/mystorm-org/BlackIce-II/blob/master/hardware/BlackIce.pdf
