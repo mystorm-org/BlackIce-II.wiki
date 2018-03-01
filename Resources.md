@@ -22,6 +22,9 @@
 # ICE40 FPGA Resources
 
 * [iCE40 LP/HX/LM Product Page]
+
+    Overview of the full iCE40 product family. Contains lots of resources at the bottom, with data sheets etc.
+
 * [iCE40 LP/HX Family Data Sheet] 
 
     Description of iCE40 family features, logic blocks, RAMs, PLLs, IOs, pinout etc.
@@ -33,6 +36,14 @@
 * [iCE40 Programming and Configuration](http://www.latticesemi.com/view_document?document_id=46502)
 
     Detailed information about how to download bitstreams into the FPGA over SPI.
+
+* [iCE40 sysCLOCK PLL Design and Usage Guide](http://www.latticesemi.com/view_document?document_id=47778)
+
+    Detailed architecture of the PLLs.
+
+* [Memory Usage Guide for iCE40 Devices](http://www.latticesemi.com/view_document?document_id=47775)
+
+    Detailed information about the capabilities of iCE40 memories, and how to use them in your design.
 
 [iCE40 LP/HX/LM Product Page]: http://www.latticesemi.com/en/Products/FPGAandCPLD/iCE40
 [iCE40 LP/HX Family Data Sheet]: http://www.latticesemi.com/view_document?document_id=49312
@@ -71,4 +82,3 @@
 [STM32L433xx Datasheet]: http://www.st.com/content/ccc/resource/technical/document/datasheet/f7/a0/fc/27/24/4e/4f/3f/DM00257192.pdf/files/DM00257192.pdf/jcr:content/translations/en.DM00257192.pdf
 [STM32L4xxxx Reference Manual]: http://www.st.com/content/ccc/resource/technical/document/reference_manual/group0/b0/ac/3e/8f/6d/21/47/af/DM00151940/files/DM00151940.pdf/jcr:content/translations/en.DM00151940.pdf
 [GNU ARM Embedded Toolchain]: https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads
-
