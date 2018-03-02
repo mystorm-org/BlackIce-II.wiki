@@ -208,6 +208,19 @@ You should see something like this in the first terminal :
   <Iceboot 0.4> Config done
   Waiting for USB serial
   ```
+
+By leaving the first terminal open and using the 2nd to cat your bitfile you get to see the response. If you unplug the BlackIce-II (or close terminals, always close them before unplugging!) you will need to reissue:
+
+  ```sh
+  stty -F /dev/ttyACM0 raw
+  cat /dev/ttyACM0
+  ```
+For your monitor terminal and in 2nd working terminal:
+
+  ```sh
+  cat chip.bin >/dev/ttyACM0
+  ```
+
 For Mac:
 
 In first monitor terminal: 
