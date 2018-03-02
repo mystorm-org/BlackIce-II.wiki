@@ -191,10 +191,10 @@ For Linux:
 In first monitor terminal: 
   ```sh
   sudo bash
+  usermod -a -G tty yourUserName
+  usermod -a -G dialout yourUserName
   stty -F /dev/ttyACM0 raw
   cat /dev/ttyACM0
-  sudo usermod -a -G tty yourUserName
-  sudo usermod -a -G dialout yourUserName
   ```
 Then in another new programming terminal:
 
