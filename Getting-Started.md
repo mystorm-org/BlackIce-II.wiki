@@ -217,7 +217,7 @@ In first monitor terminal:
 Then in another programming terminal:
 
   ```sh
-  sudo cat chip.bin >/dev/cu.usbmodem1421
+  cat chip.bin >/dev/cu.usbmodem1421
   ```
 You should see something like this in the first terminal : 
   ```sh
