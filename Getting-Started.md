@@ -196,7 +196,7 @@ In first monitor terminal:
   stty -F /dev/ttyACM0 raw
   cat /dev/ttyACM0
   ```
-_The usermod changes allow your user name to access /dev/ACM0 without route, however this will only work is re-sourcing or logging in a new terminal_
+_The usermod changes allow your user name to access /dev/ACM0 without root later, however, this will only work i logging into a new terminal_
 
 Then in another new programming terminal:
 
