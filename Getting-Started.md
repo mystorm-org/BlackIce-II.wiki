@@ -193,8 +193,10 @@ In first monitor terminal:
   sudo bash
   stty -F /dev/ttyACM0 raw
   cat /dev/ttyACM0
+  sudo usermod -a -G tty yourUserName
+  sudo usermod -a -G dialout yourUserName
   ```
-Then in another programming terminal:
+Then in another new programming terminal:
 
   ```sh
   sudo cat chip.bin >/dev/ttyACM0
