@@ -199,7 +199,7 @@ In first monitor terminal:
 Then in another new programming terminal:
 
   ```sh
-  sudo cat chip.bin >/dev/ttyACM0
+  cat chip.bin >/dev/ttyACM0
   ```
 You should see something like this in the first terminal : 
   ```sh
