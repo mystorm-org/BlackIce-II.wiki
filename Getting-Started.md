@@ -64,8 +64,8 @@ Arachne-PNR and yosys tools later.
   brew install libftdi0 python3 gawk pkg-config libffi bison mercurial
   ```
 
-Instalation of IceStorm for linux and macOS
--------------------------------------------
+Installation of IceStorm for linux and macOS
+--------------------------------------------
 
 **Downloading and installing IceStorm**
 
