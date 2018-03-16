@@ -103,7 +103,7 @@ Here's an example of that:
 icepll -i 100 -o 31
 ```
 
-Give:
+Gives:
 
 ```
 F_PLLIN:   100.000 MHz (given)
@@ -129,7 +129,7 @@ PLL verilog file. But if we add the ```-m``` option as well, we get a full funct
 For example:
 ```icepll -i 100 -o 31 -m -f pll.v```
 
-Gives the following ```pll.v``` file:
+Creates the following ```pll.v``` file:
 ```
 /**
  * PLL configuration
