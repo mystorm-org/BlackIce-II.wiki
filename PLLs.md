@@ -54,7 +54,7 @@ that leaves the input divider), the VCO frequency will have to go down to make t
 However, if we increase the divide ratio of the feedback divider (and lower the frequency of the signal
 that leaves the feedback divider), the VCO frequency will have to *up* to make both frequencies match.
 
-Putting everything together, this results in the following forumula:
+Putting everything together, this results in the following formula:
 
 ![SIMPLE mode formula](./assets/ICE40-PLL-SIMPLE-formula.png)
 
