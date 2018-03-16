@@ -3,7 +3,7 @@
 
 The BlackIce-II board has a 100 MHz oscillator that feeds straight into the FPGA.
 
-Very often, we want to run part or all of our logic at different clock speed.
+Very often, we want to run part or all of our logic at a different clock speed.
 
 This is where PLLs (Phase Locked Loop) enter the picture. It's a fundamental building block, present
 is most chips of some complexity, that can be configured to generate a clock with a wide
@@ -13,7 +13,7 @@ The ICE40 HX4K FPGA on your board has 2 such PLLs.
 
 # A Quick Look at the ICE40 PLL Operation in SIMPLE mode
 
-*Feel free to skip this section if you're interested in the inner working of a PLL.*
+*Feel free to skip this section if you're not interested in the inner working of a PLL.*
 
 We can find a lot of PLL information in the Lattice [iCE40 sysCLOCK PLL Design and Usage Guide] and the [ICE Technology Library].
 
@@ -22,23 +22,23 @@ In the Design and Usage Guide, you'll see the following block diagram:
 ![PLL block diagram](./assets/ICE40-PLL-block-diagram.png)
 
 This can be a little overwhelming if you've never used a PLL before! FPGAs are versatile beasts with a lot of different
-applications. To ensure that most options are covered, their PLLs often have a lot of features that are not needed
-for day to day electronics. 
+applications. To ensure that most options are covered, FPGA PLLs often have a lot of advanced features that are not needed
+for day to day electronics where you just want to generate a different clock. 
 
-Lattice helpfully has a SIMPLE mode that reduces the PLL to something quite a bit simpler. Let's see what happens
-to the block diagram when we use this mode:
+Lattice helpfully has a SIMPLE mode that reduces the PLL to something quite a bit, well..., simpler. Let's see what happens
+to the block diagram when we enable this mode:
 
 ![PLL block diagram - SIMPLE mode](./assets/ICE40-PLL-block-diagram-simple.png)
 
-A lot better! We're looking at a PLL that is reduced to its core minimum.
+A lot better! We're looking at a PLL that has been stripped to the bare minimum.
 
 The most important part of an PLL is the voltage controller oscillator, or VCO. It's basically a clock generator that
-can operate over a large frequency range where the frequency is controlled by a voltage. In the case of our FPGA, the 
-range of the VCO goes from 533MHz to 1066MHz.
+can operate over a large frequency range where the frequency is controlled by some internal voltage. In the case of 
+our FPGA, the range of the VCO goes from 533MHz to 1066MHz.
 
-That's much higher than what any reasonable digital circuit on an ICE40 FPGA could, but that's ok, because immediately
-after the output of the VCO we have the VCO divider `DIVQ`. This block reduces the frequency of the VCO to something 
-much more reasonable: DIVQ can divide down by a factor of 2, 4, ..., 64. If the VCO were running at 533MHz with divider set
+That's much higher than what any reasonable digital circuit on an ICE40 FPGA could run at, but that's ok, because immediately
+after the output of the VCO we see the VCO divider `DIVQ`. This block reduces the frequency of the VCO to something 
+much more reasonable: DIVQ can divide down by a factor of 2, 4, ..., 64. If the VCO were running at 533MHz with the divider set
 to divide by 64, we'd get an output frequency of 8.2MHz. Similarly, running at 1033MHz and dividing by 2, we'd get 516MHz.
 That's a very large range indeed!
 
