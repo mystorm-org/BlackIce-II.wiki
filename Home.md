@@ -22,4 +22,6 @@ to the USB ports of your board:
 
 [Connections between the STM32 and the iCE40](Connections-between-the-STM32-and-the-iCE40)
 
+[PLLs](PLLs)
+
 [Resources](Resources)
