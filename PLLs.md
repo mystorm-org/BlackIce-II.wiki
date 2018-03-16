@@ -127,7 +127,7 @@ If you add the ```-f <verilog parameter file>```, ```icepll``` will output just 
 PLL verilog file. But if we add the ```-m``` option as well, we get a full functional Verilog mode for the PLL.
 
 For example:
-```icepll -i 100 -o 31 -m -f pll.v```
+```icepll -i 100 -o 30 -m -f pll.v```
 
 Creates the following ```pll.v``` file:
 ```
