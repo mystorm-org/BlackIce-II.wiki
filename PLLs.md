@@ -172,8 +172,9 @@ and use the ```clock_out``` output to drive our logic at 30MHz.
 The [chip.v](https://github.com/mystorm-org/BlackIce-II/blob/master/examples/pll/chip.v) of the 
 [PLL](https://github.com/mystorm-org/BlackIce-II/tree/master/examples/pll) example does exactly that.
 
+# To Be Continued...
 
+Things don't stop here though. Check out [PLLs Improved](PLLs-improved) to make things even better.
 
 [iCE40 sysCLOCK PLL Design and Usage Guide]:http://www.latticesemi.com/view_document?document_id=47778
 [ICE Technology Library]:http://www.latticesemi.com/view_document?document_id=52046
-
