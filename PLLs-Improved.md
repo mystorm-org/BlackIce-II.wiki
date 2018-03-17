@@ -1,12 +1,12 @@
 
 # Introduction
 
-The [PLLs] page talked about their functionality, and the easiest way to include them in your design,
+The [PLLs](PLLs) page talked about their functionality, and the easiest way to include them in your design,
 by using the ```icepll``` tool. Check out the [example](https://github.com/mystorm-org/BlackIce-II/tree/master/examples/pll) 
 again if you need a refresher.
 
-Even when sticking to *SIMPLE* mode, there is a lot more to be said about ICE40 PLLs. And, simple 
-as the example was, a bunch of improvements are possible!
+But even when sticking to *SIMPLE* mode, there is a lot more to be said about ICE40 PLLs. And, simple 
+as the example was, some of improvements are possible!
 
 # PLLOUTGLOBAL and PLLOUTCORE
 
