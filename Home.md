@@ -24,4 +24,6 @@ to the USB ports of your board:
 
 [PLLs](PLLs)
 
+[PLLs Improved](PLLs-Improved)
+
 [Resources](Resources)
