@@ -32,7 +32,7 @@ The ICE40 FPGA has two kinds of wires:
 to eachother. The wire are short, but can be configured to be connected to eachother, and they are very flexible.
 * 8 global networks. These 8 wires each cover the full chip. 
 
-The place-and-route tool will typically use global networks for wires that have the highest fanout (=endpoint). And
+The place-and-route tool will typically use global networks for wires that have the highest fanout (=number of endpoints). And
 one of the most obvious nets for those are clocks and resets.
 
 
