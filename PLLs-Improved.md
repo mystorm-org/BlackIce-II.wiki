@@ -38,7 +38,7 @@ one of the most obvious nets for those are clocks and resets.
 
 ## SB_PLL40_CORE Original
 
-The [```sb_pll40_core```]() directory contains the ```pll.v``` that gets created by ```icepll```.
+The [```sb_pll40_core```](https://github.com/mystorm-org/BlackIce-II/tree/master/examples/pll_advanced/sb_pll40_core) directory contains the ```pll.v``` that was originally created by ```icepll```.
 
 We see that ```clock_out``` is connected to ```PLLOUTCORE```: 
 
@@ -58,7 +58,9 @@ SB_PLL40_CORE #(
 		);
 ```
 
-When running ```make```, arachne-pnr says the following:
+Go up one directory, edit the ```Makefile``` to select the right example, and type ```make```.
+
+Arachne-pnr says the following:
 
 ```
 promote_globals...
@@ -75,7 +77,7 @@ the global net.
     
 ## SB_PLL40_CORE Global Net
 
-In the [```sb_pll40_core_global```]() directory, ```clock_out``` is now connected to ```PLLOUTGLOBAL```.
+In the [```sb_pll40_core_global```](https://github.com/mystorm-org/BlackIce-II/tree/master/examples/pll_advanced/sb_pll40_core_global) directory, ```clock_out``` is now connected to ```PLLOUTGLOBAL```.
 
 Arachne shows this:
 ```
@@ -125,8 +127,7 @@ The input can not be connected to a local net.
 
 So arachne's only choice is to go from CLK_OSC100 input -> local net -> PLL at the other side.
 
-Let's now look at ```pll.v``` of the ```sb_pll40_pad``` example:
-
+Let's now look at ```pll.v``` of the [```sb_pll40_pad```](https://github.com/mystorm-org/BlackIce-II/tree/master/examples/pll_advanced/sb_pll40_pad) example:
 
 ```
 SB_PLL40_PADS #(
@@ -153,7 +154,7 @@ And here's the post-routing layout:
 
 ![SB_PLL40_PAD Layout](assets/SB_PLL40_PAD.png)
 
-Unfortunately, the layout viewer doesn't really show the actual PLL, but it's clear that everything interesting now happens
+Unfortunately, the layout viewer doesn't really show the actual PLL, but it's clear now that everything interesting now happens
 at the top. And detailed placement reports confirm that the top PLL is indeed used.
 
 The layout viewer only shows local routing, and we still see some black wiring at the location of pin CLK_OSC100. That's 
@@ -161,7 +162,7 @@ because the example uses ```PLLOUTCORE```.
 
 # Wrapping it up
 
-Putting everything together, we get the ```sb_pll40_pad_global``` example, which uses the _PAD PLL primitive and the PLLOUTGLOBAL output.
+Putting everything together, we get the [```sb_pll40_pad_global```](https://github.com/mystorm-org/BlackIce-II/tree/master/examples/pll_advanced/sb_pll40_pad_global) example, which uses the _PAD PLL primitive and the PLLOUTGLOBAL output.
 
 The layout looks like this:
 
@@ -170,10 +171,12 @@ The layout looks like this:
 For a design with the BlackIce-II board that just needs a single clock that is different than 100MHz, ```sb_pll40_pad_global``` is the
 optimal solution!
 
+# To Be Continued
 
+What if we want to multiple PLLs in one design? Or maybe we need a a clock that runs at a certain speed and another one that runs at half the speed?
 
+This will be discussed in [PLLs Advanced](PLLs-Advanced.)
 
 
 [iCE40 sysCLOCK PLL Design and Usage Guide]:http://www.latticesemi.com/view_document?document_id=47778
 [ICE Technology Library]:http://www.latticesemi.com/view_document?document_id=52046
-
