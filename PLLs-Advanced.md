@@ -63,7 +63,7 @@ The only difference is that, this time, we have a straight connection from the C
 to it.
 
 Note: In the example, we are using the ```GLOBAL``` outputs instead of ```CORE```. Not only is this the optimal way of doing things,
-for some reason, it's also the only way to get this example to work. For some reason, ```PLLOUTCOREB``` does NOT have
+it's also the only way to get this example to work. For some reason, ```PLLOUTCOREB``` does NOT have
 the expected clock, and the orange LED doesn't blink.
 
 # SB\_PLL40\_2F_CORE
