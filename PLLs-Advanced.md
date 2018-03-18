@@ -108,7 +108,7 @@ Here's the example: [```sb_pll40_2f_pad_global```]().
 
 This is where everything comes together!
 
-The [```dual_pll_4clocks```] has 4 LEDs blinking at different clock speeds.
+The [```dual_pll_4clocks```]() has 4 LEDs blinking at different clock speeds.
 
 * LED1 (red) uses the 100MHz input clock. Since we want to use the PLL that is part of that same IO, we *have* to
   use an SB_PLL_2_PAD primitive, and use the PLLOUTGLOBALA output.
