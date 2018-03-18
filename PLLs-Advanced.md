@@ -51,7 +51,7 @@ Here's a diagram with the IOs of this PLL primitive:
 
 We see the same IOs as for earlier PLLs, except for the fact that there are now 2 sets of outputs: A and B.
 
-This PLL primitive behaves exactly the same as ```SB\_PLL40\_2_PAD``` except that ```PLLOUTGLOBALA``` and ```PLLOUTCOREA```
+This PLL primitive behaves exactly the same as ```SB_PLL40_2_PAD``` except that ```PLLOUTGLOBALA``` and ```PLLOUTCOREA```
 contain a copy of ```PACKAGEPIN```, while ```PLLOUTGLOBALB``` and ```PLLOUTCOREB``` have the new clock that is generated
 by the PLL.
 
