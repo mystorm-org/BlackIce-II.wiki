@@ -162,7 +162,8 @@ because the example uses ```PLLOUTCORE```.
 
 # Wrapping it up
 
-Putting everything together, we get the [```sb_pll40_pad_global```](https://github.com/mystorm-org/BlackIce-II/tree/master/examples/pll_advanced/sb_pll40_pad_global) example, which uses the _PAD PLL primitive and the PLLOUTGLOBAL output.
+Putting everything together, we get the [```sb_pll40_pad_global```](https://github.com/mystorm-org/BlackIce-II/tree/master/examples/pll_advanced/sb_pll40_pad_global) example, 
+which uses the _PAD PLL primitive and the PLLOUTGLOBAL output.
 
 The layout looks like this:
 
