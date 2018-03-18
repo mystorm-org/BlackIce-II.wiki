@@ -62,7 +62,7 @@ example.
 The only difference is that, this time, we have a straight connection from the CLK_OSC100 pin to the PLL that's right next
 to it.
 
-Note: In the example, we are using the ```GLOBAL``` outputs instead of ```CORE```. Not only is the the optimal way of doing things,
+Note: In the example, we are using the ```GLOBAL``` outputs instead of ```CORE```. Not only is this the optimal way of doing things,
 for some reason, it's also the only way to get this example to work. For some reason, ```PLLOUTCOREB``` does NOT have
 the expected clock, and the orange LED doesn't blink.
 
