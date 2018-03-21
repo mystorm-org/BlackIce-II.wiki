@@ -7,7 +7,7 @@ They are marked as such in the picture below:
 
 # USB1
 
-USB1 is connected to straight to the built-in USB port of the STM32 chip. 
+USB1 is connected straight to the built-in USB port of the STM32 chip. 
 
 This makes it a very powerful and fast USB interface with a lot of flexilibity. The USB interface is completely configurable with firmware and can be
 programmed to behave like any USB device imaginable, with multiple end-points per device.
@@ -27,7 +27,7 @@ This is where USB2 enters the picture!
 
 # USB2
 
-The USB2 port connects to a CH340 chip: a dirt cheap USB to Serial convertor. It's the cheap equivalent an FTDI chip that can be found in many similar FPGA boards.
+The USB2 port connects to a CH340 chip: a USB to Serial convertor. It's a much cheaper equivalent if the FTDI chips that can be found in many similar FPGA boards.
  
 The serial RX/TX IOs of the CH340 connect both to a hardware UART on the STM32 and to 2 general purpose IOs on the ICE40 FPGA.
 
