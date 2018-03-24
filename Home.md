@@ -20,7 +20,7 @@ to the USB ports of your board:
 
 [Compiling STM32 firmware](Compiling-STM32-firmware)
 
-[Using an STLink Dongle and GDB with your BlackIce-II](Using-an-STLink-Dongle-and-GDB-with-your-BlackIce-II.md)
+[Using an STLink Dongle and GDB with your BlackIce-II](Using-an-STLink-Dongle-and-GDB-with-your-BlackIce-II)
 
 [Connections between the STM32 and the iCE40](Connections-between-the-STM32-and-the-iCE40)
 
