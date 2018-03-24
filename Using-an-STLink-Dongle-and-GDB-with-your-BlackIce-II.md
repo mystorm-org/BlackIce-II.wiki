@@ -65,7 +65,7 @@ make
 sudo make install
 ```
 
-Note: you will probably need a bunch of library dependencies.
+Note: you will probably need to install a bunch of libraries.
 
 ## Running OpenOCD
 
