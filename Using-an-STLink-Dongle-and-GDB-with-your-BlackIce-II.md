@@ -44,6 +44,7 @@ that you don't need) from ST for around $20, or you can buy a much cheaper clone
 are absolutely everywhere and go for as low as $1.80 on AliExpress or $6 on Amazon.
 
 They look like this:
+
 ![STLink v2 Dongle](assets/STLink-v2-dongle.jpg)
 
 # OpenOCD
