@@ -41,7 +41,8 @@ two wires: SWCLK and SWDIO.
 
 In order to drive them, you need an STLink v2 dongle. You can buy an original one (with some features
 that you don't need) from ST for around $20, or you can buy a much cheaper clone on the web. They 
-are absolutely everywhere and go for as low as $1.80 on AliExpress or $6 on Amazon.
+are absolutely everywhere and go for as low as $1.80 on AliExpress (with 50 days of delivery time) or $6 on your local
+web retailer.
 
 They look like this:
 
