@@ -51,19 +51,20 @@ Here's a diagram with the IOs of this PLL primitive:
 
 We see the same IOs as for earlier PLLs, except for the fact that there are now 2 sets of outputs: A and B.
 
-This PLL primitive behaves exactly the same as ```SB\_PLL40\_2_PAD``` except that ```PLLOUTGLOBALA``` and ```PLLOUTCOREA```
+This PLL primitive behaves exactly the same as ```SB_PLL40_2_PAD``` except that ```PLLOUTGLOBALA``` and ```PLLOUTCOREA```
 contain a copy of ```PACKAGEPIN```, while ```PLLOUTGLOBALB``` and ```PLLOUTCOREB``` have the new clock that is generated
 by the PLL.
 
-Check out the [```sb_pll40_2_pad_global```]() example. After running this, you shold see the red LED blinking about 3 times
+Check out the [```sb_pll40_2_pad_global```](https://github.com/mystorm-org/BlackIce-II/tree/master/examples/pll_advanced/sb_pll40_2_pad_global) example. 
+After running this, you shold see the red LED blinking about 3 times
 faster than the orange LED, just like our [very first PLL](https://github.com/mystorm-org/BlackIce-II/tree/master/examples/pll) 
 example. 
 
 The only difference is that, this time, we have a straight connection from the CLK_OSC100 pin to the PLL that's right next
 to it.
 
-Note: In the example, we are using the ```GLOBAL``` outputs instead of ```CORE```. Not only is the the optimal way of doing things,
-for some reason, it's also the only way to get this example to work. For some reason, ```PLLOUTCOREB``` does NOT have
+Note: In the example, we are using the ```GLOBAL``` outputs instead of ```CORE```. Not only is this the optimal way of doing things,
+it's also the only way to get this example to work. For some reason, ```PLLOUTCOREB``` does NOT have
 the expected clock, and the orange LED doesn't blink.
 
 # SB\_PLL40\_2F_CORE
@@ -87,8 +88,8 @@ you can create a different frequency is by assigning a value of ```"GENCLK_HALF"
 ```PLLOUT_SELECT_PORTA``` or ```PLLOUT_SELECT_PORTB``` parameter. And when you do so, that output port will
 carry a clock that is exactly 50% of the normal frequency.
 
-The [```sb_pll40_2f_core_global```]() example shows how that works. In [```pll.v```](), you see the following
-extra line: 
+The [```sb_pll40_2f_core_global```](https://github.com/mystorm-org/BlackIce-II/tree/master/examples/pll_advanced/sb_pll40_2f_core_global) example shows how that works. 
+In [```pll.v```](https://github.com/mystorm-org/BlackIce-II/blob/master/examples/pll_advanced/sb_pll40_2f_core_global/pll.v), you see the following extra line: 
 ```
 .PLLOUT_SELECT_PORTB("GENCLK_HALF")
 ```
@@ -102,13 +103,13 @@ from the CLK_OSC100 pin. LED2 (orange) blinks 3 times slower, using a 30MHz cloc
 This primitive is similar to the SB\_PLL40\_2F_CORE, but it uses a package pin as input instead of a regular internal routing
 net.
 
-Here's the example: [```sb_pll40_2f_pad_global```]().
+Here's the example: [```sb_pll40_2f_pad_global```](https://github.com/mystorm-org/BlackIce-II/tree/master/examples/pll_advanced/sb_pll40_2f_pad_global).
 
 # Two PLLs in one design
 
 This is where everything comes together!
 
-The [```dual_pll_4clocks```] has 4 LEDs blinking at different clock speeds.
+The [```dual_pll_4clocks```](https://github.com/mystorm-org/BlackIce-II/tree/master/examples/pll_advanced/dual_pll_4clocks) has 4 LEDs blinking at different clock speeds.
 
 * LED1 (red) uses the 100MHz input clock. Since we want to use the PLL that is part of that same IO, we *have* to
   use an SB_PLL_2_PAD primitive, and use the PLLOUTGLOBALA output.

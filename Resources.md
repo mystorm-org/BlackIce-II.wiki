@@ -97,7 +97,7 @@
 
 # Miscellaneous 
 
-* [IS61WV25616EDBLL-10TLI](http://www.issi.com/WW/pdf/61-64WV25616EDBLL.pdf) 512KByte SRAM
+* [IS61WV25616EDBLL-10TLI](http://www.issi.com/WW/pdf/61-64WV25616EDBLL.pdf) 512KBit SRAM
 
     Note: the [board schematic] says IS62WV25616DBLL-10TLI, but this component has been discontinued and replaced by the IS61WV25616EDBLL-10TLI.
 
