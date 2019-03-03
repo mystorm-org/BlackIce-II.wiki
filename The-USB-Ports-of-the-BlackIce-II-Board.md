@@ -27,30 +27,17 @@ This is where USB2 enters the picture!
 
 # USB2
 
-The USB2 port connects to a CH340 chip: a USB to Serial convertor. It's a much cheaper equivalent if the FTDI chips that can be found in many similar FPGA boards.
+The USB2 port connects to a CH340 chip: a USB to Serial converter. It's a lower cost equivalent if the FTDI chips that can be found in many similar FPGA boards.
  
 The serial RX/TX IOs of the CH340 connect both to a hardware UART on the STM32 and to 2 general purpose IOs on the ICE40 FPGA.
 
-With the default ```iceboot``` bootloader, the STM32 will do the following after powerup:
-
-* Configure its UART to 115200 buad.
-* Send the following to the USB port:
-```
-<Iceboot 0.4>
-Setup done
-```
-* It will then detach the UART from the pins and start the FPGA.
-* At this point, the FPGA will be use the pins to communicate with the CH340, by implementing its own UART.
-
-You can test USB2 by configuration the port to 115200 baud. You can also set it raw mode.
+You can use USB2 by configuration the port to 115200 baud. You can also set it raw mode for example on linux:
 
 ```
 sudo stty -F /dev/ttyUSB0 115200
 sudo stty -F /dev/ttyUSB0 raw
 sudo cat /dev/ttyUSB0
 ```
-
-If you now press the reset button on the board, you'll see ```<Iceboot ...``` message.
 
 **Important:** Earlier versions of the ```iceboot``` firmware made it possible to do the volatile bitstream load through USB2. There are still quite a bit of
 references to this on the web, and even source code of iceboot 4.0 (under ./firmware/iceboot) mention this as an option. This capability has been defeatured and
