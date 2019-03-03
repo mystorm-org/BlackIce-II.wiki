@@ -1,6 +1,6 @@
 BlackIce II Getting started
 ===========================
-![BlackIce-II](https://cdn.tindiemedia.com/images/resize/KxayzoXfVEgrlH6dmojoEeI__9Q=/p/full-fit-in/2400x1600/i/7474/products/2018-02-07T14%3A43%3A28.436Z-BlackIce-top.jpg)
+![BlackIce-II](https://github.com/mystorm-org/BlackIce-II/wiki/assets/BlackIce-top-marked.jpg)
 
 Installation prerequisites for Linux
 ------------------------------------
