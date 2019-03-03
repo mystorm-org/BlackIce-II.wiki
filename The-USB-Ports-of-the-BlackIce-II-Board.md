@@ -31,7 +31,7 @@ The USB2 port connects to a CH340 chip: a USB to Serial converter. It's a lower 
  
 The serial RX/TX IOs of the CH340 connect both to a hardware UART on the STM32 and to 2 general purpose IOs on the ICE40 FPGA, a [Uart Loopback example](https://github.com/mystorm-org/BlackIce-II/tree/master/examples/uart_loopback) written in Verilog can be used to test this.
 
-You can use USB2 by configuration the port to 115200 baud. You can also set it raw mode for example on linux:
+You can use USB2 by configuring the port to 115200 baud. You can also set it raw mode for example on linux:
 
 ```
 sudo stty -F /dev/ttyUSB0 115200
