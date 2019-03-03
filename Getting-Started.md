@@ -2,6 +2,8 @@ BlackIce II Getting started
 ===========================
 ![BlackIce-II](https://github.com/mystorm-org/BlackIce-II/wiki/assets/BlackIce-top-marked.jpg)
 
+Make sure you plug your usb cable into USB1 before using this guide.
+
 Installation prerequisites for Linux
 ------------------------------------
 
