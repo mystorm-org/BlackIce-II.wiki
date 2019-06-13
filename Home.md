@@ -1,4 +1,4 @@
-Welcome to the [BlackIce-II](lackIce-II-Overview) wiki!
+Welcome to the [BlackIce-II](BlackIce-II-Overview) wiki!
 
 [Getting Started with BlackIce II](Getting-Started)
 
