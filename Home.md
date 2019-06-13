@@ -1,4 +1,4 @@
-Welcome to the [https://github.com/mystorm-org/BlackIce-II/wiki/BlackIce-II-Overview](BlackIce-II) wiki!
+Welcome to the [BlackIce-II](lackIce-II-Overview) wiki!
 
 [Getting Started with BlackIce II](Getting-Started)
 
