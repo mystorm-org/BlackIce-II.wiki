@@ -176,7 +176,7 @@ optimal solution!
 
 What if we want to multiple PLLs in one design? Or maybe we need a a clock that runs at a certain speed and another one that runs at half the speed?
 
-This will be discussed in [PLLs Advanced](PLLs-Advanced.)
+This will be discussed in [PLLs Advanced](PLLs-Advanced).
 
 
 [iCE40 sysCLOCK PLL Design and Usage Guide]:http://www.latticesemi.com/view_document?document_id=47778
